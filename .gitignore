@@ -1,0 +1,12 @@
+node_modules/
+ios/App/build/
+ios/App/Pods/
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+out/
+Payload/
+*.ipa
+*.log
+

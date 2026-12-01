@@ -1,0 +1,17 @@
+{
+  "name": "小高学三副",
+  "short_name": "三副",
+  "description": "航海船员适任考试题库",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12161c",
+  "theme_color": "#12161c",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

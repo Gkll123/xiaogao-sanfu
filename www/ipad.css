@@ -1,0 +1,181 @@
+/* iPad ????????????? +1.5px?? ???? ?????*/
+#btn-back { font-size: 20.5px; }
+#page-title { font-size: 17.5px; }
+#btn-action { font-size: 14px; }
+.subj-chip { font-size: 14.5px; }
+.subj-chip b { font-size: 15.5px; }
+.subj-chip small { font-size: 12.5px; }
+.subj-row { font-size: 16px; }
+.subj-row .sub { font-size: 13px; }
+.subj-row .ar { font-size: 14px; }
+.search-wrap input { font-size: 15.5px; }
+.search-ico { font-size: 15.5px; }
+#btn-clear { font-size: 15.5px; }
+#btn-scope { font-size: 14px; }
+.search-summary { font-size: 14px; }
+.search-group { font-size: 14px; }
+.search-result { font-size: 15.5px; }
+.search-result .meta { font-size: 13px; }
+.resume .t1 { font-size: 15px; }
+.resume .t2 { font-size: 13px; }
+.resume .go { font-size: 14px; }
+.resume .x { font-size: 16.5px; }
+.grid-title { font-size: 14px; }
+.menu-item { font-size: 16px; }
+.menu-item .ico { font-size: 18.5px; }
+.menu-item .sub { font-size: 13px; }
+.tc-head { font-size: 14.5px; }
+.tc-head span { font-size: 12.5px; }
+.tc-ring-txt b { font-size: 21.5px; }
+.tc-ring-txt span { font-size: 11.5px; }
+.tc-grid b { font-size: 20.5px; }
+.tc-grid span { font-size: 13px; }
+.tc-foot { font-size: 13px; }
+.tc-weak { font-size: 13px; }
+.stat-row .label { font-size: 14px; }
+.stat-row .value { font-size: 20.5px; }
+.pbar { font-size: 14px; }
+#mode-toggle { font-size: 13px; }
+.qno { font-size: 13px; }
+.speak { font-size: 14.5px; }
+.badge { font-size: 12.5px; }
+.option .letter { font-size: 14.5px; }
+.answer-feedback { font-size: 14.5px; }
+.answer-feedback .e { font-size: 15px; }
+.toolbar button { font-size: 13.5px; }
+.btn { font-size: 16.5px; }
+.filters button { font-size: 14px; }
+.overview-grid button { font-size: 14.5px; }
+.overview-grid small { font-size: 11.5px; }
+.sec-title { font-size: 15.5px; }
+.cat-ch-h { font-size: 15px; }
+.cat-ch-h small { font-size: 12.5px; }
+.cat-sec { font-size: 14px; }
+.cat-sec small { font-size: 12.5px; }
+.chap-redo,.chap-block { font-size: 18.5px; }
+.wrong-chap-h { font-size: 14px; }
+.wrong-chap-h span { font-size: 12.5px; }
+.wrong-grp-practice { font-size: 12.5px; }
+.seg button { font-size: 14.5px; }
+.switch-row { font-size: 14px; }
+.theme-card .nm { font-size: 13px; }
+.theme-card .tick { font-size: 11.5px; }
+.wrong-redo { font-size: 12.5px; }
+.wrong-redo b { font-size: 17.5px; }
+.wrong-redo span { font-size: 11.5px; }
+/* 错题勾选 + 自选题库 */ .wrong-pick { font-size: 18.5px; }
+.sel-bar .n { font-size: 14px; }
+.sel-bar button { font-size: 14px; }
+/* 弹层内主操作按钮：跟输入框同宽、跟内容齐边，高度收一格 */ .sheet>.btn { font-size: 16px; }
+#wrong-actions .wact .btn { font-size: 14.5px; }
+.set-row .nm { font-size: 15px; }
+.set-row .nm .sub { font-size: 12.5px; }
+.set-row .op { font-size: 13px; }
+.wrong-item .q { font-size: 15.5px; }
+.wrong-item .m { font-size: 13px; }
+.empty { font-size: 15px; }
+.panel .ptitle { font-size: 15.5px; }
+.chips button { font-size: 14.5px; }
+.exam-hero-t { font-size: 24.5px; }
+.exam-hero-s { font-size: 14px; }
+.ec-icon { font-size: 27.5px; }
+.ec-title { font-size: 16.5px; }
+.ec-sub { font-size: 12.5px; }
+.ec-score span { font-size: 31.5px; }
+.ec-score small { font-size: 12px; }
+.ec-meta { font-size: 12.5px; }
+.ec-days { font-size: 13.5px; }
+.ec-days b { font-size: 17.5px; }
+.exam-foot { font-size: 12.5px; }
+.exam-head { font-size: 14px; }
+.timer { font-size: 15.5px; }
+.score-sub { font-size: 14.5px; }
+.result-grid .k { font-size: 13px; }
+.result-grid .v { font-size: 18.5px; }
+.stat-box .k { font-size: 13px; }
+.stat-box .v { font-size: 20.5px; }
+.mi { font-size: 16px; }
+.mi .ar { font-size: 16.5px; }
+.section-title { font-size: 14px; }
+.note-item { font-size: 15px; }
+.note-item .t { font-size: 13px; }
+.fs-row button { font-size: 14.5px; }
+.heat-legend { font-size: 11px; }
+.hist-item { font-size: 14.5px; }
+.hist-item .t { font-size: 13px; }
+.hist-item .s { font-size: 17.5px; }
+.tab-item { font-size: 13.5px; }
+.tab-item .ti { font-size: 18.5px; }
+.sheet-title { font-size: 17px; }
+.sheet-title .x { font-size: 21.5px; }
+.card-grid button { font-size: 13px; }
+.note-in { font-size: 15.5px; }
+.toast { font-size: 14.5px; }
+/* 空状态：圆底图标 */ .empty .ico { font-size: 31.5px; }
+.ai-text { font-size: 15.5px; }
+.ai-foot { font-size: 12px; }
+.ai-loading,.ai-err { font-size: 14.5px; }
+.ai-loading small,.ai-err small { font-size: 12.5px; }
+.ai-msg { font-size: 15px; }
+.ai-chat-form input { font-size: 15.5px; }
+.pnav-back { font-size: 23.5px; }
+.pnav-seg { font-size: 14.5px; }
+.pnav-more { font-size: 20.5px; }
+.pstat { font-size: 13.5px; }
+.pstat #prac-progress { font-size: 14.5px; }
+.qmeta { font-size: 13.5px; }
+.qmeta .qno { font-size: 13.5px; }
+.options .option { font-size: 16px; }
+.options .option .letter { font-size: 14px; }
+.answer-feedback { font-size: 15px; }
+.ptools button { font-size: 12px; }
+.ptools button b { font-size: 16.5px; }
+.ptools button span { font-size: 11.5px; }
+.pfoot .btn { font-size: 16.5px; }
+/* 设置面板 */ .set-row { font-size: 15.5px; }
+.set-seg button { font-size: 14px; }
+.gfig .tag { font-size: 12.5px; }
+.gdots button { font-size: 12.5px; }
+/* 关联题：组干提示 + 小题问句 */ .gstem { font-size: 14px; }
+.figref { font-size: 13.5px; }
+.xt-card-h { font-size: 15.5px; }
+.xt-more { font-size: 13.5px; }
+.xt-obj { font-size: 13.5px; }
+.xt-g b { font-size: 13.5px; }
+.xt-g small { font-size: 12.5px; }
+.xt-chip { font-size: 13.5px; }
+.xt-sec { font-size: 13.5px; }
+.xt-bank-group { font-size: 14.5px; }
+.xt-num { font-size: 13px; }
+.xt-empty { font-size: 13.5px; }
+.xt-panel-h b { font-size: 16.5px; }
+.xt-close { font-size: 17.5px; }
+.xt-step-t { font-size: 16.5px; }
+.xt-step-s { font-size: 14px; }
+.xt-input { font-size: 19.5px; }
+.xt-keypad button { font-size: 19.5px; }
+.xt-keypad button.k-fn { font-size: 14.5px; }
+.xt-face span { font-size: 14px; }
+.xt-rule>div { font-size: 14px; }
+.xt-agree { font-size: 14px; }
+.xt-wait { font-size: 14.5px; }
+.xt-exam-head { font-size: 14px; }
+.xt-timer-o { font-size: 15.5px; }
+.xt-score small { font-size: 16.5px; }
+.xt-pass { font-size: 14px; }
+
+/* ---- iPad touch / safe-area / wide layout ---- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overscroll-behavior-y: none; }
+#tabbar { padding-bottom: env(safe-area-inset-bottom); }
+button, .option, .mi, .menu-item, .tab-item { min-height: 44px; -webkit-tap-highlight-color: transparent; }
+.qcard .rich, .option .content, #prac-q { -webkit-user-select: text; user-select: text; }
+@media (min-width: 700px) {
+  #app { max-width: 880px; }
+  .sheet { max-width: 760px; }
+  .qcard { padding: 22px 24px; }
+  .option { padding: 15px 16px; }
+}
+@media (orientation: landscape) and (min-width: 900px) {
+  #view-practice .qcard { max-height: calc(100vh - 200px); overflow: auto; -webkit-overflow-scrolling: touch; }
+}

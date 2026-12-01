@@ -1,0 +1,12 @@
+{
+  "appId": "com.xiaogao.sanfu",
+  "appName": "小高学三副",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": false,
+    "scrollEnabled": true,
+    "allowsLinkPreview": false
+  }
+}

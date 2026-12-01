@@ -1,0 +1,55 @@
+name: build-ipad-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  ipa:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install node deps
+        run: |
+          if [ -f package-lock.json ]; then npm ci || npm install; else npm install; fi
+
+      - name: Sync web assets + install CocoaPods
+        run: |
+          npx cap sync ios || (npx cap copy ios && cd ios/App && pod install --repo-update)
+
+      - name: Build unsigned device app
+        run: |
+          set -o pipefail
+          cd ios/App
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CODE_SIGN_ENTITLEMENTS="" \
+            build | tail -60
+
+      - name: Package unsigned ipa
+        run: |
+          set -e
+          APP=$(find ios/App/build/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' | head -1)
+          echo "APP=$APP"
+          rm -rf out Payload
+          mkdir -p out Payload
+          cp -R "$APP" Payload/
+          zip -qry out/xiaogao-ipad-unsigned.ipa Payload
+          ls -lh out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xiaogao-ipad-unsigned-ipa
+          path: out/xiaogao-ipad-unsigned.ipa
+          if-no-files-found: error
